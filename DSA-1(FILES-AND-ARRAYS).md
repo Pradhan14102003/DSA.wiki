@@ -30,13 +30,13 @@ int main()
 
    int temp;
 
-   fp=fopen("file1.txt","w");
+   fp=fopen("file1.txt","w"); // opening a file
 
-   int a[5],b[5];
+   int a[5],b[5]; //Declaring an array 
 
    int i=0;
 
-   printf("enter the array element");
+   printf("enter the array element"); //
 
    for(i=0;i<5;i++)
 
