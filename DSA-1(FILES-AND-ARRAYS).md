@@ -26,7 +26,7 @@ int main()
 
 {
 
-   FILE *fp,*fp1;
+   FILE *fp,*fp1; // creating a file pointer
 
    int temp;
 
